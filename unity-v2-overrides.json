@@ -1,0 +1,17 @@
+{
+  "assets": {
+    "Build/WebGL.data.unityweb": [
+      "Build/split/data.part00",
+      "Build/split/data.part01",
+      "Build/split/data.part02",
+      "Build/split/data.part03"
+    ],
+    "Build/WebGL.wasm.unityweb": [
+      "Build/split/wasm.part00",
+      "Build/split/wasm.part01",
+      "Build/split/wasm.part02",
+      "Build/split/wasm.part03",
+      "Build/split/wasm.part04"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+<linker>
+  <assembly fullname="AngelUnder, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AngelUnder.AnimatorAudioEventBySpeedComponent" preserve="all" />
+    <type fullname="AngelUnder.AnimatorCGCharacterBlink" preserve="all" />
+    <type fullname="AngelUnder.AnimatorCgSpeedComponent" preserve="all" />
+    <type fullname="AngelUnder.AnimatorDialogueTalkAdapter" preserve="all" />
+    <type fullname="AngelUnder.AnimatorEventReceiver" preserve="all" />
+    <type fullname="AngelUnder.BasicFmodEventEmitter" preserve="all" />
+    <type fullname="AngelUnder.ModesDialogueCG" preserve="all" />
+    <type fullname="AngelUnder.MultipleFmodEventEmitter" preserve="all" />
+    <type fullname="AngelUnder.SetActiveCommandComponent" preserve="all" />
+    <type fullname="AngelUnder.SimpleCgSpeedComponent" preserve="all" />
+    <type fullname="AngelUnder.SkeletonGraphicAnimatorCG" preserve="all" />
+    <type fullname="AngelUnder.SkeletonGraphicStateMachineUpdater" preserve="all" />
+    <type fullname="AngelUnder.StepsDialogueCG" preserve="all" />
+    <type fullname="AngelUnder.EffectDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.FXDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.StandardHideDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.StandardShowDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.StepsDialogueCGStepConfig" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.AnimatorDialogueTalkAdapter/AnimatorCharacterData" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.ModesDialogueCGGroupConfig" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.ModesDialogueCGGroupSequenceConfig" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.PlayModesCommandCgCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.SetAnimatorDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.WaitDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.StepsDialogueCgGroupSequenceConfig" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.UnityEventDialogueCgCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.MultipleFmodEventEmitter/EventData" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.AnimationEventUnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.WaitForAnimatorEventDialogueCgCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.HideOverlayDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.ShowOverlayDialogueCGCommand" preserve="nothing" serialized="true" />
+    <type fullname="AngelUnder.AnimatorAudioEventBySpeedComponent/Data" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="spine-unity, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Spine.Unity.SkeletonDataAsset" preserve="all" />
+    <type fullname="Spine.Unity.SkeletonGraphic" preserve="all" />
+    <type fullname="Spine.Unity.SpineAtlasAsset" preserve="all" />
+    <type fullname="Spine.Unity.BlendModeMaterials" preserve="nothing" serialized="true" />
+    <type fullname="Spine.Unity.MeshGenerator" preserve="nothing" serialized="true" />
+    <type fullname="Spine.Unity.MeshGenerator/Settings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Cinemachine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Unity.Cinemachine.CinemachineExternalImpulseListener" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineImpulseListener/ImpulseReaction" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.TextureParameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.ColorLookup" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="FMODUnity">
+    <type fullname="FMOD.GUID" preserve="nothing" serialized="true" />
+    <type fullname="FMODUnity.EventReference" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
